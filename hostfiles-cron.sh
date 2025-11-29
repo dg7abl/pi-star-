@@ -10,7 +10,6 @@ rpi-rw
 # Wieder auf Read-Only
 rpi-ro
 
-exit 0
 ##Datei so /usr/local/sbin/hostfiles-cron.sh speichern und schließen.
 ##Script ausführbar machen sudo chmod +x /usr/local/sbin/hostfiles-cron.sh
 ##Crontab erstellen sudo crontab -e
